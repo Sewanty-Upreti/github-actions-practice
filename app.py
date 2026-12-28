@@ -1,4 +1,4 @@
-# this is a calculator app
+# this is a calculator app in python
 def add(a, b):
     return a + b
 
